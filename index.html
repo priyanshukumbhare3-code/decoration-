@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple &amp; New — Craft Work &amp; Modern Decoration</title>
+  <meta name="description" content="Clean simple interior work and fresh new decoration for homes, celebrations, and modern living spaces." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Simple and New Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+            <rect x="2" y="2" width="24" height="24" rx="6" stroke="currentColor" stroke-width="1.8" />
+            <path d="M8 20V12.5C8 9.46243 10.4624 7 13.5 7H14.5C17.5376 7 20 9.46243 20 12.5V20" stroke="currentColor" stroke-width="1.8" />
+            <circle cx="14" cy="14" r="2.2" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Simple &amp; New</strong>
+          <small>Work &amp; Decoration</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#showcase">Showcase</a>
+        <a href="#services">Services</a>
+        <a href="#estimator">Estimator</a>
+        <a href="#packages">Packages</a>
+        <a href="#contact" class="nav-cta">Book Consult</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Simple Craftsmanship · Fresh Decoration</p>
+          <h1>Clean <em>Simple Work</em> &amp; Inspired <em>New Decoration</em>.</h1>
+          <p class="hero-lead">
+            Whether you want calm, minimal everyday home finishing or a fresh new decorative transformation for your room or celebration, we blend neat craftsmanship with modern warmth.
+          </p>
+          <div class="hero-actions">
+            <a href="#showcase" class="btn btn-primary">Explore Designs</a>
+            <a href="#estimator" class="btn btn-outline">Estimate Your Space</a>
+          </div>
+          <dl class="hero-stats">
+            <div>
+              <dt>180+</dt>
+              <dd>Spaces Styled</dd>
+            </div>
+            <div>
+              <dt>3–7 Days</dt>
+              <dd>Simple Work Turnaround</dd>
+            </div>
+            <div>
+              <dt>100%</dt>
+              <dd>Custom Finishes</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card">
+            <img src="assets/hero.jpg" alt="Warm minimalist living room combining oak craftsmanship and fresh decorative accents" />
+            <div class="hero-badge">
+              <span class="badge-dot"></span>
+              <span>Signature Blend: Simple Woodwork + New Decor</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Two Pillars -->
+    <section class="pillars">
+      <div class="container pillars-grid">
+        <article class="pillar-card">
+          <span class="pillar-num">01</span>
+          <div>
+            <h2>Simple Work</h2>
+            <p>Minimalist floating shelves, clean wall trims, neutral drapes, warm ambient lights, and clutter-free functional finishes built to last.</p>
+          </div>
+        </article>
+        <article class="pillar-card accent">
+          <span class="pillar-num">02</span>
+          <div>
+            <h2>New Decoration</h2>
+            <p>Contemporary fluted wall panels, illuminated arch backdrops, curated florals, textured accents, and fresh modern dining &amp; event styling.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Showcase Gallery -->
+    <section class="section" id="showcase">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Selected Portfolio</p>
+            <h2>Simple Work &amp; New Decoration Gallery</h2>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Filter decoration designs">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Designs</button>
+            <button class="filter-btn" data-filter="simple" role="tab" aria-selected="false">Simple Work</button>
+            <button class="filter-btn" data-filter="new" role="tab" aria-selected="false">New Decoration</button>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Card 1 -->
+          <article class="design-card" data-category="simple" data-title="Serene Corner &amp; Floating Shelves" data-tag="Simple Work" data-timeline="3–4 Days" data-desc="Clean oak floating shelves, soft wall molding, neutral linen curtains, and handcrafted ceramic styling for calm everyday living.">
+            <div class="card-media">
+              <img src="assets/simple-work.jpg" alt="Minimalist corner with floating wooden shelves and ceramic pottery" loading="lazy" />
+              <span class="card-tag">Simple Work</span>
+            </div>
+            <div class="card-body">
+              <h3>Serene Corner &amp; Floating Shelves</h3>
+              <p>Minimalist wooden joinery, subtle wall molding, and calm neutral textiles.</p>
+              <div class="card-meta">
+                <span>3–4 Days</span>
+                <button class="text-link open-modal-btn" type="button">View Details &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="design-card" data-category="new" data-title="Fluted Wall &amp; Illuminated Arch" data-tag="New Decoration" data-timeline="4–6 Days" data-desc="A modern focal wall featuring fluted wood slats, warm recessed LED lighting, an illuminated arch backdrop, and terracotta floral accents.">
+            <div class="card-media">
+              <img src="assets/new-decor.jpg" alt="Contemporary feature wall with fluted wood panels and illuminated arch backdrop" loading="lazy" />
+              <span class="card-tag tag-new">New Decoration</span>
+            </div>
+            <div class="card-body">
+              <h3>Fluted Wall &amp; Illuminated Arch</h3>
+              <p>Warm LED-lit arch backdrop with pastel florals and fluted wood texture.</p>
+              <div class="card-meta">
+                <span>4–6 Days</span>
+                <button class="text-link open-modal-btn" type="button">View Details &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="design-card" data-category="new" data-title="Contemporary Dining &amp; Festive Table" data-tag="New Decoration" data-timeline="1–2 Days" data-desc="Elevated dining setup with natural linen runners, brushed brass candle holders, fresh eucalyptus stems, and stoneware table accents.">
+            <div class="card-media">
+              <img src="assets/dining-decor.jpg" alt="Modern dining table decorated with linen runner, brass candles, and eucalyptus" loading="lazy" />
+              <span class="card-tag tag-new">New Decoration</span>
+            </div>
+            <div class="card-body">
+              <h3>Contemporary Dining &amp; Festive Table</h3>
+              <p>Linen runner, brass candle glow, stoneware, and fresh botanicals.</p>
+              <div class="card-meta">
+                <span>1–2 Days</span>
+                <button class="text-link open-modal-btn" type="button">View Details &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="design-card" data-category="simple" data-title="Warm Minimalist Living Lounge" data-tag="Simple Work" data-timeline="5–7 Days" data-desc="Complete living room refresh combining clean plaster wall finishes, custom oak accents, sculptural vases, and soft pendant lighting.">
+            <div class="card-media">
+              <img src="assets/hero.jpg" alt="Warm minimalist living room with oak wood and soft pendant lighting" loading="lazy" />
+              <span class="card-tag">Simple Work</span>
+            </div>
+            <div class="card-body">
+              <h3>Warm Minimalist Living Lounge</h3>
+              <p>Plaster walls, oak warmth, linen seating, and gentle ambient lighting.</p>
+              <div class="card-meta">
+                <span>5–7 Days</span>
+                <button class="text-link open-modal-btn" type="button">View Details &rarr;</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section section-muted" id="services">
+      <div class="container">
+        <div class="section-head centered">
+          <p class="eyebrow">What We Do</p>
+          <h2>Tailored Work &amp; Decoration Services</h2>
+          <p class="section-sub">Clear, reliable execution from quick room refreshes to complete new decorative setups.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z" />
+              </svg>
+            </div>
+            <h3>Simple Home Work</h3>
+            <p>Clean wall painting, subtle paneling, floating shelves, curtain rods, and neat everyday utility styling.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M6 21V10a6 6 0 1 1 12 0v11" />
+                <path d="M3 21h18" />
+                <circle cx="12" cy="10" r="2" />
+              </svg>
+            </div>
+            <h3>New Feature Walls</h3>
+            <p>Fluted wooden slats, arched niches, textured plaster finishes, and warm concealed LED strip accents.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M12 3v3M5.6 5.6l2.1 2.1M18.4 5.6l-2.1 2.1M4 13h16M7 13a5 5 0 0 1 10 0v5H7v-5z" />
+              </svg>
+            </div>
+            <h3>Lighting &amp; Ambience</h3>
+            <p>Pendant lights, warm cove glow, wall sconces, and layered evening illumination for cozy atmospheres.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M12 21c4.5-3 7-6.8 7-10.5A4.5 4.5 0 0 0 12 7a4.5 4.5 0 0 0-7 3.5C5 14.2 7.5 18 12 21z" />
+              </svg>
+            </div>
+            <h3>Event &amp; Festive Decor</h3>
+            <p>Fresh floral backdrops, welcome arches, dining centerpieces, and modern home celebration styling.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Estimator -->
+    <section class="section" id="estimator">
+      <div class="container estimator-wrap">
+        <div class="estimator-info">
+          <p class="eyebrow">Plan Your Project</p>
+          <h2>Quick Space &amp; Decor Estimator</h2>
+          <p>Select your space, preferred style, and approximate area to get an instant timeline and budget guide.</p>
+          <ul class="check-list">
+            <li>Transparent material and labor breakdown</li>
+            <li>Flexible options for simple budgets and premium new looks</li>
+            <li>On-site measurement before final confirmation</li>
+          </ul>
+        </div>
+
+        <form class="estimator-card" id="estimatorForm" aria-label="Decoration estimator">
+          <div class="field">
+            <label for="spaceType">Space Type</label>
+            <select id="spaceType">
+              <option value="1">Living Room / Lounge</option>
+              <option value="0.85">Bedroom / Study</option>
+              <option value="1.15">Dining &amp; Celebration Backdrop</option>
+              <option value="1.45">Full Home Refresh</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label>Style Focus</label>
+            <div class="pill-group" id="styleGroup">
+              <button type="button" class="pill active" data-rate="1">Simple Work</button>
+              <button type="button" class="pill" data-rate="1.35">New Decoration</button>
+              <button type="button" class="pill" data-rate="1.65">Both Combined</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <div class="range-label">
+              <label for="areaRange">Approximate Area</label>
+              <strong id="areaValue">150 sq. ft.</strong>
+            </div>
+            <input type="range" id="areaRange" min="60" max="600" step="10" value="150" />
+          </div>
+
+          <div class="estimate-result">
+            <div>
+              <span class="result-label">Estimated Range</span>
+              <strong class="result-price" id="estimatePrice">$450 – $620</strong>
+            </div>
+            <div>
+              <span class="result-label">Est. Duration</span>
+              <strong class="result-days" id="estimateDays">3–5 Days</strong>
+            </div>
+          </div>
+
+          <button type="button" class="btn btn-primary btn-full" id="applyEstimateBtn">Use This Estimate in Inquiry</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Packages -->
+    <section class="section section-muted" id="packages">
+      <div class="container">
+        <div class="section-head centered">
+          <p class="eyebrow">Simple Pricing Tiers</p>
+          <h2>Choose a Package That Fits</h2>
+        </div>
+
+        <div class="packages-grid">
+          <article class="package-card">
+            <p class="pkg-tier">Essential</p>
+            <h3>Simple Work Refresh</h3>
+            <p class="pkg-price">From $350</p>
+            <p class="pkg-desc">Ideal for neat, functional upgrades without heavy renovation.</p>
+            <ul>
+              <li>1 accent wall paint or clean trim</li>
+              <li>2 floating oak or pine shelves</li>
+              <li>Basic warm lighting &amp; curtain fit</li>
+              <li>2–4 days completion</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-full package-select" data-package="Simple Work Refresh">Choose Simple Refresh</a>
+          </article>
+
+          <article class="package-card featured">
+            <span class="pkg-badge">Most Popular</span>
+            <p class="pkg-tier">Signature</p>
+            <h3>New Decoration Look</h3>
+            <p class="pkg-price">From $790</p>
+            <p class="pkg-desc">Modern textured panels, warm lighting, and curated visual styling.</p>
+            <ul>
+              <li>Fluted panel or arch feature wall</li>
+              <li>Warm concealed LED lighting setup</li>
+              <li>Curated vases, mirrors &amp; decor props</li>
+              <li>4–6 days completion</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-full package-select" data-package="New Decoration Look">Choose New Look</a>
+          </article>
+
+          <article class="package-card">
+            <p class="pkg-tier">Complete</p>
+            <h3>Simple + New Combo</h3>
+            <p class="pkg-price">From $1,250</p>
+            <p class="pkg-desc">Full room finishing paired with custom new decoration and event styling.</p>
+            <ul>
+              <li>Full room simple carpentry &amp; paint</li>
+              <li>Statement feature wall &amp; lighting</li>
+              <li>Table, textile &amp; floral styling</li>
+              <li>6–9 days completion</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-full package-select" data-package="Simple + New Combo">Choose Complete Combo</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow">Get in Touch</p>
+          <h2>Start Your Decoration Project</h2>
+          <p>Tell us whether you need simple everyday work, a brand-new decorative theme, or both. We will reply with a clean plan and quote.</p>
+
+          <div class="contact-details">
+            <div>
+              <strong>Studio Hours</strong>
+              <span>Mon – Sat · 9:30 AM – 7:00 PM</span>
+            </div>
+            <div>
+              <strong>Email</strong>
+              <span>hello@simpleandnew.studio</span>
+            </div>
+            <div>
+              <strong>Service Areas</strong>
+              <span>Home Interiors, Apartments &amp; Event Spaces</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="field">
+              <label for="fullName">Your Name</label>
+              <input type="text" id="fullName" placeholder="e.g. Aarav Patel" required />
+            </div>
+            <div class="field">
+              <label for="phoneOrEmail">Phone or Email</label>
+              <input type="text" id="phoneOrEmail" placeholder="e.g. +1 555 234 5678" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="workCategory">What Are You Looking For?</label>
+            <select id="workCategory">
+              <option value="Simple Work">Simple Work (Minimalist / Everyday Finishing)</option>
+              <option value="New Decoration">New Decoration (Feature Wall / Festive / Modern)</option>
+              <option value="Simple Work + New Decoration">Both Simple Work &amp; New Decoration</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="projectNotes">Project Details</label>
+            <textarea id="projectNotes" rows="4" placeholder="Share room size, colors you like, or celebration date..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Send Inquiry</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Simple &amp; New</strong>
+        <p>Thoughtful simple work and fresh decoration for modern spaces.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#showcase">Showcase</a>
+        <a href="#services">Services</a>
+        <a href="#estimator">Estimator</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="copyright">&copy; <span id="year"></span> Simple &amp; New Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Design Preview Modal -->
+  <div class="modal-backdrop" id="designModal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <img id="modalImg" src="" alt="" />
+      <div class="modal-content">
+        <span class="card-tag" id="modalTag"></span>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+        <p class="modal-timeline">Estimated Timeline: <strong id="modalTimeline"></strong></p>
+        <button type="button" class="btn btn-primary btn-full" id="modalRequestBtn">Request This Style</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
